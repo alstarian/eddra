@@ -1,0 +1,309 @@
+# EDdra city facts: latitude|longitude|fact (max 130 letters)|city (a note for people)
+43.6533|-79.3839|The CN Tower here was the world's tallest free-standing structure for over 30 years|Toronto, Ontario, CA
+45.5088|-73.5878|It is the second-largest city in Canada, and it was first called Ville-Marie, the City of Mary|Montreal, Quebec, CA
+49.2497|-123.1193|Greenpeace was founded here|Vancouver, British Columbia, CA
+51.0501|-114.0853|It hosted the 1988 Winter Olympics, the first Winter Games in Canada|Calgary, Alberta, CA
+53.5501|-113.4687|West Edmonton Mall was once the largest shopping mall in the world|Edmonton, Alberta, CA
+45.4112|-75.6981|In winter its Rideau Canal becomes one of the world's largest skating rinks|Ottawa, Ontario, CA
+49.8844|-97.1470|Winnie-the-Pooh got his name from Winnie, a real bear who was named after this city|Winnipeg, Manitoba, CA
+43.5789|-79.6583|Its curvy twin condo towers are nicknamed the Marilyn Monroe towers|Mississauga, Ontario, CA
+43.6834|-79.7663|It was once called the Flower City because of its huge greenhouse industry|Brampton, Ontario, CA
+43.2501|-79.8496|It is nicknamed the Waterfall Capital of the World, with more than 100 waterfalls|Hamilton, Ontario, CA
+49.1063|-122.8251|It is known as the City of Parks|Surrey, British Columbia, CA
+46.8123|-71.2145|Its old town still has its city walls, and is a UNESCO World Heritage Site|Québec, Quebec, CA
+44.6427|-63.5769|A cannon is fired from its Citadel every day at noon|Halifax, Nova Scotia, CA
+45.5699|-73.6920|The city sits on its own island, Île Jésus|Laval, Quebec, CA
+42.9834|-81.2330|Insulin's co-discoverer, Frederick Banting, had his big idea while living here|London, Ontario, CA
+43.8668|-79.2663|It calls itself Canada's High-Tech Capital|Markham, Ontario, CA
+43.8361|-79.4983|Canada's Wonderland, the country's first major theme park, opened here in 1981|Vaughan, Ontario, CA
+45.4772|-75.7016|The Canadian Museum of History stands here, looking across the river at Parliament Hill|Gatineau, Quebec, CA
+52.1324|-106.6689|It was named after a purple berry|Saskatoon, Saskatchewan, CA
+43.4254|-80.5112|It was called Berlin until 1916|Kitchener, Ontario, CA
+49.2664|-122.9526|It was named after Robert Burnaby, a legislator, explorer and merchant|Burnaby, British Columbia, CA
+42.3001|-83.0165|Detroit, in the United States, is just north of here|Windsor, Ontario, CA
+50.4501|-104.6178|It was once called Pile of Bones|Regina, Saskatchewan, CA
+43.4501|-79.6829|Its Glen Abbey golf course is famous for hosting the Canadian Open|Oakville, Ontario, CA
+49.1700|-123.1368|Its Steveston harbour was once a giant of the salmon canning world|Richmond, British Columbia, CA
+43.3862|-79.8371|Its Royal Botanical Gardens is one of the largest botanical gardens in Canada|Burlington, Ontario, CA
+43.9001|-78.8496|Its car making story began with horse-drawn carriages at the McLaughlin company|Oshawa, Ontario, CA
+46.4900|-80.9900|A giant nickel coin, nine metres tall, stands here|Greater Sudbury, Ontario, CA
+49.0580|-122.2526|Its airshow is one of the biggest in Canada|Abbotsford British Columbia, British Columbia, CA
+48.4168|-71.0657|It sits by one of the southernmost fjords in the Northern Hemisphere|Saguenay, Quebec, CA
+49.8831|-119.4857|Its lake is the home of a legendary lake monster called Ogopogo|Kelowna, British Columbia, CA
+43.5459|-80.2560|It is called the Royal City, because it was named after the British royal family's old family name|Guelph, Ontario, CA
+46.3451|-72.5477|Its name means Three Rivers, but it really has only one, split into three mouths by islands|Trois-Rivières, Quebec, CA
+43.3601|-80.3127|It was made in 1973 by joining three towns: Galt, Preston and Hespeler|Cambridge, Ontario, CA
+43.8834|-78.9329|It was once the home of a spy school nicknamed Camp X|Whitby, Ontario, CA
+44.2298|-76.4810|It was the first capital of the Province of Canada|Kingston, Ontario, CA
+43.4668|-80.5164|The BlackBerry was born here|Waterloo, Ontario, CA
+47.5649|-52.7093|The first transatlantic wireless signal was received here in 1901|St. John's, Newfoundland and Labrador, CA
+48.3820|-89.2502|A rock formation in its bay looks like a sleeping giant|Thunder Bay, Ontario, CA
+46.0945|-64.7965|Twice a day a wave called a tidal bore rolls up its river|Moncton, New Brunswick, CA
+48.4359|-123.3516|Its Chinatown is the second oldest in North America, after San Francisco's|Victoria, British Columbia, CA
+44.3001|-78.3162|For many years its lift lock was the highest hydraulic boat lift in the world|Peterborough, Ontario, CA
+52.2668|-113.8020|It was named after elk: early traders mistook them for European red deer|Red Deer, Alberta, CA
+49.7000|-112.8186|Its High Level Bridge is the longest and highest steel trestle bridge in North America|Lethbridge, Alberta, CA
+49.1664|-123.9400|The Nanaimo bar, a no-bake chocolate treat, comes from here|Nanaimo, British Columbia, CA
+43.1001|-79.0663|The Horseshoe Falls here are the most powerful waterfall in North America|Niagara Falls, Ontario, CA
+45.9454|-66.6656|One of Canada's oldest universities is here, founded in 1785|Fredericton, New Brunswick, CA
+45.2708|-66.0562|At its Reversing Falls, the sea pushes the river backwards twice a day|Saint John, New Brunswick, CA
+46.2346|-63.1256|The talks that led to Canada began here in 1864|Charlottetown, Prince Edward Island, CA
+50.0393|-110.6766|It is called the Gas City, because it sits on huge natural gas fields|Medicine Hat, Alberta, CA
+53.9166|-122.7530|A giant log-style man called Mr. PG greets visitors|Prince George, British Columbia, CA
+60.7161|-135.0538|It got its name from river rapids that looked like the manes of white horses|Whitehorse, Yukon, CA
+62.4541|-114.3725|It is one of the best places on Earth to watch the northern lights|Yellowknife, Northwest Territories, CA
+63.7470|-68.5173|Its name means place of many fish|Iqaluit, Nunavut, CA
+50.4001|-105.5345|A network of tunnels runs under its downtown, with legends of bootleggers|Moose Jaw, Saskatchewan, CA
+51.1762|-115.5698|It is home to Canada's first national park|Banff, Alberta, CA
+50.1182|-122.9540|It is named after the whistling sound of a marmot|Whistler, British Columbia, CA
+43.3668|-80.9497|Its Shakespeare festival is one of the most famous in the world, and Justin Bieber grew up here|Stratford, Ontario, CA
+43.1334|-80.2664|It is called the Telephone City: Alexander Graham Bell invented the phone at his home here|Brantford, Ontario, CA
+46.5168|-84.3333|Canada's first woman in space, Roberta Bondar, was born here|Sault Ste. Marie, Ontario, CA
+51.4617|-112.7101|The World's Largest Dinosaur stands here: a 26-metre T. rex you can climb inside|Drumheller, Alberta, CA
+42.9787|-82.4041|North America's first commercial oil well was dug close by, in Oil Springs|Sarnia, Ontario, CA
+43.1713|-79.2427|It is called the Garden City|St. Catharines, Ontario, CA
+40.7143|-74.0060|The city has more than 800 languages spoken in it|New York, New York, US
+34.0522|-118.2437|The Hollywood Sign first read Hollywoodland|Los Angeles, California, US
+41.8500|-87.6500|The first skyscraper went up here in 1885|Chicago, Illinois, US
+29.7633|-95.3633|Houston was one of the first words spoken from the Moon|Houston, Texas, US
+33.4484|-112.0740|It is the most populous state capital in the United States|Phoenix, Arizona, US
+39.9524|-75.1636|The first zoo in the United States is here|Philadelphia, Pennsylvania, US
+29.4241|-98.4936|The Alamo is here, and so is a River Walk one level below the streets|San Antonio, Texas, US
+32.7157|-117.1647|Its zoo was a pioneer of open-air exhibits without cages|San Diego, California, US
+32.7831|-96.8067|The frozen margarita machine was invented here in 1971|Dallas, Texas, US
+30.3322|-81.6556|It is the largest city by area in the mainland United States|Jacksonville, Florida, US
+30.2672|-97.7431|Its bridge is home to the world's largest urban bat colony|Austin, Texas, US
+32.7254|-97.3208|Twice a day, cowboys drive longhorn cattle through its Stockyards|Fort Worth, Texas, US
+37.3394|-121.8950|It was the first civilian town the Spanish founded in California|San Jose, California, US
+39.9612|-82.9988|Wendy's opened its very first restaurant here in 1969|Columbus, Ohio, US
+35.2271|-80.8431|It was named after Queen Charlotte, and is nicknamed the Queen City|Charlotte, North Carolina, US
+39.7684|-86.1580|Its 500-mile race happens at the largest sports venue in the world by seats|Indianapolis, Indiana, US
+37.7749|-122.4194|Its cable cars are the last manually operated ones in the world|San Francisco, California, US
+47.6062|-122.3321|The first Starbucks opened here in 1971|Seattle, Washington, US
+39.7392|-104.9847|It sits exactly one mile above sea level|Denver, Colorado, US
+35.4676|-97.5164|The first parking meter in the world was installed here in 1935|Oklahoma City, Oklahoma, US
+36.1659|-86.7844|It has a full-size copy of the Parthenon from Athens|Nashville, Tennessee, US
+38.8951|-77.0364|No building here may tower over the city: a 1910 law limits their height|Washington D.C., District of Columbia, US
+31.7587|-106.4869|The margarita may have been invented close by, just across the border in Juárez|El Paso, Texas, US
+36.1750|-115.1372|The Strip, its most famous street, is mostly outside the city limits|Las Vegas, Nevada, US
+42.3584|-71.0598|The first subway in the United States opened here in 1897|Boston, Massachusetts, US
+42.3314|-83.0457|It is called the Motor City, and Motown music was born here|Detroit, Michigan, US
+45.5234|-122.6762|It has the smallest urban park in the United States, with just one tree|Portland, Oregon, US
+38.2542|-85.7594|The Kentucky Derby has been run here every year since 1875|Louisville, Kentucky, US
+35.1495|-90.0490|Elvis Presley's home, Graceland, is here|Memphis, Tennessee, US
+39.2904|-76.6122|The words of the American national anthem were written here|Baltimore, Maryland, US
+43.0389|-87.9065|Harley-Davidson was founded here in 1903|Milwaukee, Wisconsin, US
+35.0845|-106.6511|It hosts the largest hot air balloon festival in the world|Albuquerque, New Mexico, US
+32.2217|-110.9265|It was the first city in the United States named a UNESCO City of Gastronomy|Tucson, Arizona, US
+36.7477|-119.7724|A man spent 40 years digging an underground home and garden here by hand|Fresno, California, US
+38.5816|-121.4944|It is called the City of Trees|Sacramento, California, US
+39.0997|-94.5786|It is known as the City of Fountains, with around 200 of them|Kansas City, Missouri, US
+33.7490|-84.3880|Coca-Cola was invented here in 1886|Atlanta, Georgia, US
+41.2563|-95.9404|The Reuben sandwich may have been invented here|Omaha, Nebraska, US
+38.8339|-104.8214|The view from Pikes Peak above it inspired the song America the Beautiful|Colorado Springs, Colorado, US
+25.7743|-80.1937|It is the only major American city founded by a woman|Miami, Florida, US
+36.8529|-75.9780|It has the longest pleasure beach in the world|Virginia Beach, Virginia, US
+33.7670|-118.1892|The grand old ocean liner Queen Mary is parked here as a hotel|Long Beach, California, US
+37.8044|-122.2708|Walt Disney visited its Children's Fairyland for ideas before he built Disneyland|Oakland, California, US
+44.9800|-93.2638|You can walk through miles of its downtown indoors, on bridges called skyways|Minneapolis, Minnesota, US
+36.1540|-95.9928|It was called the Oil Capital of the World|Tulsa, Oklahoma, US
+27.9475|-82.4584|It is nicknamed Cigar City|Tampa, Florida, US
+29.9547|-90.0751|Jazz was born here|New Orleans, Louisiana, US
+37.6922|-97.3375|It is called the Air Capital of the World because so many planes were built here|Wichita, Kansas, US
+41.4995|-81.6954|The Rock and Roll Hall of Fame is here|Cleveland, Ohio, US
+21.3069|-157.8583|It has the only royal palace in the United States|Honolulu, Hawaii, US
+33.8353|-117.9145|The very first Disneyland opened here in 1955|Anaheim, California, US
+37.9887|-84.4777|It is known as the Horse Capital of the World|Lexington, Kentucky, US
+40.7357|-74.1724|Its Branch Brook Park has the largest collection of cherry blossom trees in the United States|Newark, New Jersey, US
+44.9444|-93.0933|It was once called Pig's Eye, after a tavern owner|Saint Paul, Minnesota, US
+39.1271|-84.5144|America's first professional baseball team was the Cincinnati Red Stockings|Cincinnati, Ohio, US
+28.5383|-81.3792|It is nicknamed the City Beautiful|Orlando, Florida, US
+40.4406|-79.9959|It has 446 bridges|Pittsburgh, Pennsylvania, US
+38.6273|-90.1979|Its Gateway Arch is the tallest arch in the world|St Louis, Missouri, US
+42.8865|-78.8784|Buffalo wings are said to have been invented here, at the Anchor Bar in 1964|Buffalo, New York, US
+61.2181|-149.9003|Its Lake Hood is one of the busiest seaplane bases in the world|Anchorage, Alaska, US
+39.5296|-119.8138|It calls itself the Biggest Little City in the World|Reno, Nevada, US
+43.6135|-116.2035|Its university football field is bright blue|Boise, Idaho, US
+37.5538|-77.4603|It had the first successful electric streetcar system in the country|Richmond, Virginia, US
+40.7608|-111.8911|The lake it is named after is several times saltier than the sea|Salt Lake City, Utah, US
+33.5207|-86.8025|Its statue of Vulcan is the largest cast-iron statue in the world|Birmingham, Alabama, US
+43.1548|-77.6156|Kodak was founded here, so millions of memories began in this city|Rochester, New York, US
+47.6597|-117.4291|Father's Day started here in 1910|Spokane, Washington, US
+35.6870|-105.9378|It is the oldest state capital in the United States|Santa Fe, New Mexico, US
+41.8240|-71.4128|Its State House has one of the largest self-supported marble domes in the world|Providence, Rhode Island, US
+32.7763|-79.9327|The first museum in America was founded here in 1773|Charleston, South Carolina, US
+32.0835|-81.0998|The Girl Scouts of the USA began here in 1912|Savannah, Georgia, US
+24.5552|-81.7816|A giant painted buoy marks the Southernmost Point here|Key West, Florida, US
+43.0731|-89.4012|Its downtown sits on a narrow strip of land between two lakes|Madison, Wisconsin, US
+43.0831|-73.7846|Its race course, opened in 1863, is one of the oldest sports venues in the country|Saratoga Springs, New York, US
+43.0945|-79.0567|Niagara Falls State Park is the oldest state park in the United States|Niagara Falls, New York, US
+64.8378|-147.7164|In the middle of summer it gets more than 21 hours of daylight|Fairbanks, Alaska, US
+58.3019|-134.4197|No road leads here: you arrive by boat or by plane|Juneau, Alaska, US
+43.6574|-70.2589|The poet Henry Wadsworth Longfellow was born here|Portland, Maine, US
+44.4759|-73.2121|Ben & Jerry's started here in an old gas station in 1978|Burlington, Vermont, US
+43.0481|-76.1474|It is called the Salt City|Syracuse, New York, US
+41.7637|-72.6851|Mark Twain wrote some of his most famous books here|Hartford, Connecticut, US
+41.3081|-72.9282|The first public telephone exchange opened here in 1878|New Haven, Connecticut, US
+42.3751|-71.1056|The oldest university in the United States, Harvard, is here|Cambridge, Massachusetts, US
+42.5198|-70.8955|It goes all in on Halloween, with festivities for the whole month of October|Salem, Massachusetts, US
+39.3642|-74.4231|Its street names are on the American Monopoly board, and its boardwalk was the first in the country|Atlantic City, New Jersey, US
+40.3487|-74.6590|Albert Einstein spent the last years of his life here|Princeton, New Jersey, US
+38.9786|-76.4918|It was once, briefly, the capital of the United States|Annapolis, Maryland, US
+35.0456|-85.3097|It was the first city in the country to offer super-fast gigabit internet to everyone|Chattanooga, Tennessee, US
+35.9606|-83.9207|A giant golden ball called the Sunsphere stands here, from the 1982 World's Fair|Knoxville, Tennessee, US
+34.5037|-93.0552|Its hot spring water fell as rain about 4,000 years ago|Hot Springs, Arkansas, US
+30.4433|-91.1875|Its name is French for red stick|Baton Rouge, Louisiana, US
+30.6944|-88.0430|It held the first Mardi Gras in the United States, before New Orleans|Mobile, Alabama, US
+34.7304|-86.5859|It is called Rocket City: the Saturn V Moon rocket was developed here|Huntsville, Alabama, US
+27.7709|-82.6793|It once had 768 sunny days in a row|St. Petersburg, Florida, US
+26.1223|-80.1434|It is called the Venice of America because of its many canals|Fort Lauderdale, Florida, US
+29.3013|-94.7977|Its first European settlements were built by a French pirate|Galveston, Texas, US
+27.8006|-97.3964|The aircraft carrier USS Lexington, nicknamed the Blue Ghost, is a museum here|Corpus Christi, Texas, US
+33.3944|-104.5249|Even its streetlights look like aliens|Roswell, New Mexico, US
+35.1981|-111.6513|Pluto was discovered here in 1930|Flagstaff, Arizona, US
+33.5092|-111.8990|Its Arabian Horse Show has been running since 1955|Scottsdale, Arizona, US
+34.8697|-111.7610|Its red rocks glow orange and red at sunrise and sunset|Sedona, Arizona, US
+33.8303|-116.5453|Its aerial tramway has cabins that slowly spin as they climb|Palm Springs, California, US
+34.4208|-119.6982|It is known as the American Riviera|Santa Barbara, California, US
+37.8716|-122.2728|Two elements are named after it and its university: berkelium and californium|Berkeley, California, US
+37.4419|-122.1430|The garage here where Hewlett-Packard began is called the birthplace of Silicon Valley|Palo Alto, California, US
+37.3230|-122.0322|Apple's headquarters here is a giant ring|Cupertino, California, US
+44.0521|-123.0867|It is nicknamed TrackTown, USA because it loves running so much|Eugene, Oregon, US
+47.2529|-122.4443|It is nicknamed the City of Destiny|Tacoma, Washington, US
+41.1400|-104.8203|It hosts one of the largest outdoor rodeos in the world|Cheyenne, Wyoming, US
+46.8772|-96.7898|Roger Maris, a home run legend, grew up here|Fargo, North Dakota, US
+43.5437|-96.7280|It is named after the waterfalls of its Big Sioux River|Sioux Falls, South Dakota, US
+40.8000|-96.6670|It was called Lancaster before it was renamed after Abraham Lincoln|Lincoln, Nebraska, US
+39.7589|-84.1916|The Wright brothers grew up here and built their planes here|Dayton, Ohio, US
+41.6639|-83.5552|It is called the Glass City|Toledo, Ohio, US
+41.0814|-81.5190|It was once called the Rubber Capital of the World|Akron, Ohio, US
+42.3173|-85.1782|It is called Cereal City, because Kellogg's started here|Battle Creek, Michigan, US
+42.9634|-85.6681|It is nicknamed Furniture City|Grand Rapids, Michigan, US
+42.2776|-83.7409|Its Michigan Stadium is the largest stadium in the United States|Ann Arbor, Michigan, US
+44.5192|-88.0198|Its football team is owned by its fans, not by a billionaire|Green Bay, Wisconsin, US
+46.7833|-92.1066|Its Aerial Lift Bridge rises straight up to let giant ships pass|Duluth, Minnesota, US
+39.8017|-89.6437|Abraham Lincoln lived here before he became president|Springfield, Illinois, US
+40.2859|-76.6502|Its street lamps are shaped like Hershey's Kisses|Hershey, Pennsylvania, US
+51.5085|-0.1257|The London Underground is the oldest metro in the world, opened in 1863|London, England, GB
+52.4814|-1.8998|People here love to say it has more miles of canals than Venice|Birmingham, England, GB
+53.4809|-2.2374|The first computer to run a stored program was built here in 1948|Manchester, England, GB
+55.8651|-4.2576|It has the third-oldest underground railway in the world|Glasgow, Scotland, GB
+53.4106|-2.9779|The Beatles came from here|Liverpool, England, GB
+53.7965|-1.5478|The oldest surviving film in the world was shot here in 1888|Leeds, England, GB
+53.3830|-1.4659|It is home to the oldest football club in the world|Sheffield, England, GB
+55.9521|-3.1965|It was the first city named a UNESCO City of Literature|Edinburgh, Scotland, GB
+51.4552|-2.5966|The first chocolate Easter egg in Britain was made here|Bristol, England, GB
+51.4800|-3.1800|The first million-pound cheque is said to have been signed here, at its Coal Exchange|Cardiff, Wales, GB
+54.5968|-5.9254|The Titanic was built here|Belfast, Northern Ireland, GB
+52.6386|-1.1317|A king, Richard III, was found under a car park here|Leicester, England, GB
+52.4066|-1.5122|The modern bicycle was born here|Coventry, England, GB
+53.7939|-1.7521|It was the world's first UNESCO City of Film|Bradford, England, GB
+52.9536|-1.1505|Its castle and forest are home to the Robin Hood legend|Nottingham, England, GB
+54.9733|-1.6140|Its river has a bridge that tilts like a blinking eye|Newcastle upon Tyne, England, GB
+50.9040|-1.4043|The Titanic set sail from here|Southampton, England, GB
+50.7990|-1.0913|It is the only island city in the United Kingdom|Portsmouth, England, GB
+50.3715|-4.1430|The Pilgrim Fathers sailed from here to America in 1620|Plymouth, England, GB
+52.9228|-1.4766|Lara Croft was created here|Derby, England, GB
+51.4562|-0.9711|Its famous music festival has been held here since 1971|Reading, England, GB
+52.5855|-2.1230|Britain's first automatic traffic lights were installed here in 1927|Wolverhampton, England, GB
+51.6208|-3.9432|The first passenger railway in the world opened here in 1807|Swansea, Wales, GB
+52.0417|-0.7558|It is famous for its concrete cows|Milton Keynes, England, GB
+57.1437|-2.0981|It is called the Granite City, and its stone sparkles in the sun|Aberdeen, Scotland, GB
+52.6278|1.2983|It was England's first UNESCO City of Literature|Norwich, England, GB
+51.8797|-0.4175|It was famous for making hats, and its football team is still called the Hatters|Luton, England, GB
+51.5580|-1.7812|Its Magic Roundabout is made of five mini-roundabouts|Swindon, England, GB
+51.7522|-1.2560|It has the oldest university in the English-speaking world|Oxford, England, GB
+52.2000|0.1167|The structure of DNA was worked out here|Cambridge, England, GB
+53.9576|-1.0827|Its Shambles is one of the best-preserved medieval streets in the world|York, England, GB
+50.8284|-0.1395|It has the oldest electric railway still running in the world|Brighton, England, GB
+54.5762|-1.2348|Its Transporter Bridge carries cars across the river in a hanging platform|Middlesbrough, England, GB
+53.8167|-3.0500|Its tower was inspired by the Eiffel Tower|Blackpool, England, GB
+54.9046|-1.3822|It was once called the largest shipbuilding town in the world|Sunderland, England, GB
+56.4691|-2.9749|It was known for jute, jam and journalism|Dundee, Scotland, GB
+50.7236|-3.5275|Its medieval underground passages are open to visitors|Exeter, England, GB
+51.8657|-2.2431|Its cathedral's cloisters became corridors of Hogwarts in the films|Gloucester, England, GB
+51.3751|-2.3617|It has the only naturally hot springs you can bathe in in the UK|Bath, England, GB
+51.2790|1.0799|Chaucer's famous pilgrims were on their way here|Canterbury, England, GB
+53.1905|-2.8919|It has the most complete city walls in Britain|Chester, England, GB
+54.7768|-1.5757|Its cathedral and castle were one of Britain's first World Heritage Sites|Durham, England, GB
+57.4791|-4.2240|The river through it flows from Loch Ness|Inverness, Scotland, GB
+56.1190|-3.9368|Its castle guarded the gateway to the Highlands|Stirling, Scotland, GB
+53.2268|-0.5379|Its cathedral was the tallest building in the world for over 200 years|Lincoln, England, GB
+51.0651|-1.3187|A huge round table, said to be King Arthur's, hangs in its Great Hall|Winchester, England, GB
+51.0693|-1.7957|Its cathedral has one of the oldest working clocks in the world|Salisbury, England, GB
+53.7446|-0.3352|Its phone boxes are cream, not red|Hull, England, GB
+53.0042|-2.1854|It is the home of British pottery, known as The Potteries|Stoke-on-Trent, England, GB
+53.7628|-2.7045|The first KFC in the United Kingdom opened here|Preston, England, GB
+52.5736|-0.2478|Its cathedral holds the tomb of Queen Katherine of Aragon|Peterborough, England, GB
+52.0592|1.1555|It is one of the oldest towns in England that people have never stopped living in|Ipswich, England, GB
+51.8892|0.9042|It was the first capital of Roman Britain|Colchester, England, GB
+51.9001|-2.0797|Its Gold Cup is one of the most famous horse races in the world|Cheltenham, England, GB
+51.5095|-0.5954|The comedy The Office was set here|Slough, England, GB
+51.6553|-0.3960|Harry Potter was filmed close by, at Leavesden Studios|Watford, England, GB
+52.2500|-0.8833|It is famous for making shoes, and its football team is the Cobblers|Northampton, England, GB
+53.6490|-1.7842|Rugby league was born here in 1895|Huddersfield, England, GB
+52.1917|-1.7073|William Shakespeare was born here|Stratford-upon-Avon, England, GB
+51.4833|-0.6000|Its castle is the largest inhabited castle in the world|Windsor, England, GB
+56.3952|-3.4314|Scottish kings were crowned at Scone, just outside this city|Perth, Scotland, GB
+51.5877|-2.9983|Its Transporter Bridge is one of very few left in the world|Newport, Wales, GB
+54.8951|-2.9382|It sits near the western end of Hadrian's Wall|Carlisle, England, GB
+52.1893|-2.2200|Worcestershire sauce was invented here|Worcester, England, GB
+54.4877|-0.6150|Part of Dracula takes place here|Whitby, England, GB
+54.9981|-7.3093|Its city walls have never been broken through|Londonderry, Northern Ireland, GB
+19.0728|72.8826|Its lunchbox carriers, the dabbawalas, deliver around 200,000 meals a day|Mumbai, Maharashtra, IN
+28.6519|77.2315|Its Qutb Minar is a tower over 70 metres tall, built about 800 years ago|Delhi, National Capital Territory of Delhi, IN
+28.6214|77.2148|Its Lotus Temple is shaped like a flower with 27 marble petals|New Delhi, National Capital Territory of Delhi, IN
+12.9719|77.5937|It is called the Silicon Valley of India|Bengaluru, Karnataka, IN
+17.3840|78.4564|The legendary Koh-i-Noor diamond is said to come from mines near here|Hyderabad, Telangana, IN
+23.0258|72.5873|It was India's first UNESCO World Heritage City|Ahmedabad, Gujarat, IN
+13.0878|80.2785|Its Marina Beach is the longest city beach in India|Chennai, Tamil Nadu, IN
+22.5626|88.3630|India's first metro line opened here in 1984|Kolkata, West Bengal, IN
+21.1959|72.8302|Most of the world's diamonds are cut and polished here|Surat, Gujarat, IN
+18.5196|73.8554|The world's largest vaccine maker is here|Pune, Maharashtra, IN
+26.9196|75.7878|It is called the Pink City: it was painted pink to welcome a prince in 1876|Jaipur, Rajasthan, IN
+26.8393|80.9231|It is called the City of Nawabs|Lucknow, Uttar Pradesh, IN
+26.4652|80.3498|It was once called the Manchester of the East|Kanpur, Uttar Pradesh, IN
+21.1463|79.0849|It is called the Orange City|Nagpur, Maharashtra, IN
+22.7179|75.8333|It has been ranked India's cleanest city many years in a row|Indore, Madhya Pradesh, IN
+23.2547|77.4029|It is called the City of Lakes|Bhopal, Madhya Pradesh, IN
+17.6801|83.2016|A real submarine sits on its beach as a museum|Visakhapatnam, Andhra Pradesh, IN
+25.5941|85.1356|It was once Pataliputra, capital of some of India's greatest empires|Patna, Bihar, IN
+22.2994|73.2081|Its Laxmi Vilas Palace is said to be bigger than Buckingham Palace|Vadodara, Gujarat, IN
+27.1833|78.0167|The Taj Mahal is here|Agra, Uttar Pradesh, IN
+19.9973|73.7910|It is called the Wine Capital of India|Nashik, Maharashtra, IN
+25.3167|83.0104|It is one of the oldest cities in the world still lived in|Varanasi, Uttar Pradesh, IN
+34.0857|74.8055|People live on houseboats here, on Dal Lake|Srinagar, Jammu and Kashmir, IN
+31.6223|74.8753|The Golden Temple here serves free meals to tens of thousands of people every day|Amritsar, Punjab, IN
+25.4448|81.8432|Its Kumbh Mela is one of the largest gatherings of people on Earth|Prayagraj, Uttar Pradesh, IN
+23.3432|85.3094|It is called the City of Waterfalls|Ranchi, Jharkhand, IN
+11.0055|76.9661|It is called the Manchester of South India|Coimbatore, Tamil Nadu, IN
+23.1670|79.9501|Its river runs between tall white marble cliffs|Jabalpur, Madhya Pradesh, IN
+26.2298|78.1734|One of the oldest written zeros in the world is in a temple here|Gwalior, Madhya Pradesh, IN
+26.2684|73.0059|It is called the Blue City because of its blue houses|Jodhpur, Rajasthan, IN
+9.9190|78.1195|It is called the city that never sleeps|Madurai, Tamil Nadu, IN
+30.7363|76.7884|The architect Le Corbusier planned it|Chandigarh, Chandigarh, IN
+26.1844|91.7458|It has one of the largest tea auctions in the world|Guwahati, Assam, IN
+12.2979|76.6393|Its palace lights up with almost 100,000 bulbs|Mysuru, Karnataka, IN
+8.4855|76.9492|Mahatma Gandhi called it the Evergreen City of India|Thiruvananthapuram, Kerala, IN
+9.9399|76.2602|It is called the Queen of the Arabian Sea|Kochi, Kerala, IN
+20.2724|85.8338|It is called the Temple City of India|Bhubaneswar, Odisha, IN
+30.3244|78.0339|The famous Doon School is here|Dehradun, Uttarakhand, IN
+24.5858|73.7135|It is called the City of Lakes, and has a palace that seems to float on one|Udaipur, Rajasthan, IN
+31.1044|77.1666|Its mountain railway goes through more than 100 tunnels|Shimla, Himachal Pradesh, IN
+27.0333|88.2667|Its little steam railway is called the Toy Train|Darjeeling, West Bengal, IN
+27.3257|88.6122|On a clear day you can see Kangchenjunga, the world's third-highest mountain|Gangtok, Sikkim, IN
+25.5689|91.8831|It is called the Scotland of the East|Shillong, Meghalaya, IN
+11.9338|79.8298|Its old French quarter still has French street names|Puducherry, Puducherry, IN
+30.1078|78.2926|It is called the Yoga Capital of the World|Rishikesh, Uttarakhand, IN
+34.1650|77.5840|It is one of the highest towns in the world, at about 3,500 metres|Leh, Ladakh, IN
+26.9176|70.9039|It is called the Golden City because of its yellow sandstone|Jaisalmer, Rajasthan, IN
+18.0000|79.5833|Its thousand-pillar temple is over 800 years old|Warangal, Telangana, IN
+12.9172|74.8560|It is famous for its red clay roof tiles, called Mangalore tiles|Mangaluru, Karnataka, IN
+11.2480|75.7804|It is called the City of Spices|Kozhikode, Kerala, IN
+27.8815|78.0746|It is famous for its locks|Aligarh, Uttar Pradesh, IN
+28.4601|77.0263|More than 250 of the world's Fortune 500 companies have an office here|Gurugram, Haryana, IN
+22.8028|86.1855|It was India's first planned industrial city|Jamshedpur, Jharkhand, IN
+11.4134|76.6952|Its mountain railway climbs with toothed wheels through the hills|Udhagamandalam, Tamil Nadu, IN
+29.9479|78.1603|Its name means Gateway to God|Haridwar, Uttarakhand, IN
+24.8081|93.9442|It has the oldest polo ground in the world still in use|Imphal, Manipur, IN
+25.6747|94.1110|Every December the Hornbill Festival fills it with music and dance|Kohima, Nagaland, IN
